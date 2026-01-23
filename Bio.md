@@ -42,7 +42,7 @@ Abaixo estão os repositórios que contêm dados e códigos referentes às minha
 
 Atualmente, curso **Ciências da Computação** na **UFLA**, onde desenvolvo minha base teórica e prática em programação, estruturas de dados, algoritmos e fundamentos da computação. Estou no 3º período da graduação.
 
-*   **Graduação em [Ciências da Computação]** - [UFLA] (Atualmente no 3º Período)
+*   **Graduação em Ciências da Computação** - UFLA (Atualmente no 3º Período)
 
 ---
 
