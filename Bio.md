@@ -32,9 +32,9 @@ Possuo experiência com linguagens de programação e ferramentas amplamente uti
 
 Abaixo estão os repositórios que contêm dados e códigos referentes às minhas publicações e projetos aplicados:
 
-*   **[Sistema Bancário de Clientes (C++)]**
-    *   *Descrição:* [O Sistema Bancário de Clientes é um projeto desenvolvido em C++ para gerenciar registros de usuários por meio de operações como cadastro, busca, ordenação, edição e exclusão de dados, utilizando arquivos CSV e binários para armazenamento. O sistema explora conceitos fundamentais da linguagem, incluindo estruturas, vetores dinâmicos, QuickSort, busca binária e manipulação de arquivos, oferecendo uma interface simples via terminal para demonstrar, na prática, a aplicação de algoritmos e boas práticas de programação.].
-    *   🔗 [https://github.com/TimyThunder/Sistema-banc-rio-de-clientes-em-C-.git]
+*   **Sistema Bancário de Clientes (C++)**
+    *   *Descrição:* O Sistema Bancário de Clientes é um projeto desenvolvido em C++ para gerenciar registros de usuários por meio de operações como cadastro, busca, ordenação, edição e exclusão de dados, utilizando arquivos CSV e binários para armazenamento. O sistema explora conceitos fundamentais da linguagem, incluindo estruturas, vetores dinâmicos, QuickSort, busca binária e manipulação de arquivos, oferecendo uma interface simples via terminal para demonstrar, na prática, a aplicação de algoritmos e boas práticas de programação.
+    *   🔗 https://github.com/TimyThunder/Sistema-banc-rio-de-clientes-em-C-.git
 
 ---
 
