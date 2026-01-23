@@ -55,13 +55,13 @@ Atualmente, curso **Ciências da Computação** na **UFLA**, onde desenvolvo min
 Abaixo estão meus principais perfis e identificadores acadêmicos e profissionais, onde você pode acompanhar minhas produções, projetos e atividades.
 
 <div align="left">
-  <a href="[www.linkedin.com/in/felipe-emmendoerfer-4b6713350]" target="_blank">
+  <a href="www.linkedin.com/in/felipe-emmendoerfer-4b6713350" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="[https://orcid.org/0009-0005-0961-1574]" target="_blank">
+  <a href="https://orcid.org/0009-0005-0961-1574" target="_blank">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
   </a>
-  <a href="[ http://lattes.cnpq.br/1595652633259449]" target="_blank">
+  <a href="http://lattes.cnpq.br/1595652633259449" target="_blank">
     <img src="https://img.shields.io/badge/Lattes-CNPq-blue?style=for-the-badge" alt="Lattes"/>
   </a>
   <a href="mailto:[felipe.emmendoerfer@estudante.ufla.br]" target="_blank">
