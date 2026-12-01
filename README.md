@@ -24,9 +24,9 @@
 
 Sou estudante de **Ciência da Computação na Universidade Federal de Lavras (UFLA)** e bolsista de iniciação científica no projeto **Kanon Kairos**, onde atuo como **PO/PM** (Product Owner / Product Manager) no desenvolvimento de um agente de IA. Gosto de aprender construindo: pego um conceito novo, transformo em algo que funciona e meço o resultado.
 
-- 🔬 **Estudando agora:** LLMs, agentes RAG e grafos de conhecimento (GraphRAG)
-- 🕸️ **Interesse:** quando a estrutura em grafo melhora as respostas de um LLM e quando ela não compensa o custo
-- 🎨 **Também faço:** design, edição de vídeo e marketing digital (fui diretor de marketing da Atlética Imperial, 2025–2026)
+- 🔬 **Estudando agora:** LLMs, agentes RAG e grafos de conhecimento (GraphRAG), SQL e Java (Orientado a Objetos).
+- 🕸️ **Interesse:** Formas de otimizar processos existentes ou aprimorar aplicações.
+- 🎨 **Também faço:** design, edição de vídeo e marketing digital (fui diretor de marketing)
 - 🎯 **Buscando:** estágio em IA, dados ou desenvolvimento de software
 - 📍 Lavras, MG, Brasil
 
