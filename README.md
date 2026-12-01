@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/felipe-emmendoerfer-4b6713350" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/felipe-emmendoerfer" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:felipe.emmendoerfer@estudante.ufla.br"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://orcid.org/0009-0005-0961-1574" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/></a>
   <a href="http://lattes.cnpq.br/1595652633259449" target="_blank"><img src="https://img.shields.io/badge/Lattes-CNPq-005EB8?style=for-the-badge" alt="Lattes"/></a>
@@ -26,7 +26,7 @@ Sou estudante de **Ciência da Computação na Universidade Federal de Lavras (U
 
 - 🔬 **Estudando agora:** LLMs, agentes RAG e grafos de conhecimento (GraphRAG)
 - 🕸️ **Interesse:** quando a estrutura em grafo melhora as respostas de um LLM e quando ela não compensa o custo
-- 🎨 **Também faço:** design, edição de vídeo e marketing digital (diretor de marketing da Atlética Imperial)
+- 🎨 **Também faço:** design, edição de vídeo e marketing digital (fui diretor de marketing da Atlética Imperial, 2025–2026)
 - 🎯 **Buscando:** estágio em IA, dados ou desenvolvimento de software
 - 📍 Lavras, MG, Brasil
 
@@ -35,7 +35,7 @@ Sou estudante de **Ciência da Computação na Universidade Federal de Lavras (U
 ## 🛠️ Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,html,css,django,git,github,vscode,figma,ps&perline=12" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,postgres,spring,react,django,html,css,git,github,vscode,figma,ps&perline=15" alt="Tecnologias" />
 </p>
 
 | Área | Ferramentas |
@@ -43,7 +43,7 @@ Sou estudante de **Ciência da Computação na Universidade Federal de Lavras (U
 | **Linguagens** | Python, C++, Java, SQL, HTML/CSS |
 | **IA e dados** | LLMs, agentes RAG, grafos de conhecimento, Microsoft GraphRAG, Ollama, embeddings |
 | **Grafos e visualização** | Pyvis, Force Atlas 2 |
-| **Web** | Django, Streamlit |
+| **Web e banco de dados** | Django, Streamlit, Spring Boot, React, PostgreSQL |
 | **Ferramentas** | Git, GitHub, VS Code, Geany, Figma |
 | **Design e conteúdo** | Photoshop, Canva, edição de vídeo |
 
@@ -58,6 +58,10 @@ Experimento controlado e 100% local que mede em que tipo de pergunta o GraphRAG 
 ### 🕸️ [GraphRAG App](https://github.com/FelipeEmmendoerfer/GraphRag_App)
 Aplicação web que une o Microsoft GraphRAG a modelos locais via Ollama. Você envia um documento, o sistema extrai entidades e relações, monta o grafo de conhecimento e permite conversar com o conteúdo (buscas Local, Global, Drift e Basic) e explorar o grafo de forma interativa, no estilo Gephi.
 `Python` `GraphRAG` `Ollama` `Pyvis` `LLM`
+
+### 🏐 [Arena Hub](https://github.com/jvrezendem/arenaHUB)
+Sistema web para agendar aulas e reservas em quadras de areia, em desenvolvimento na disciplina de Engenharia de Software. Atuo como Product Owner de uma equipe de 3 pessoas.
+`Java` `Spring Boot` `React` `PostgreSQL`
 
 ### 💰 [Sistema Bancário de Clientes](https://github.com/FelipeEmmendoerfer/Sistema-banc-rio-de-clientes-em-C-)
 Sistema em C++ para cadastro, busca, ordenação, edição e exclusão de clientes, com persistência em CSV e binário. Usa QuickSort, busca binária e vetores dinâmicos. Projeto em grupo da disciplina Introdução aos Algoritmos (UFLA).
@@ -76,12 +80,16 @@ Tela de login desktop em Python com PySimpleGUI, opção de salvar login e persi
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FelipeEmmendoerfer&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeEmmendoerfer&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FelipeEmmendoerfer&theme=tokyonight" alt="Resumo do perfil" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FelipeEmmendoerfer&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FelipeEmmendoerfer&theme=tokyonight" alt="Repositórios por linguagem" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FelipeEmmendoerfer&theme=tokyonight" alt="Linguagens com mais commits" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=FelipeEmmendoerfer&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
 ---
