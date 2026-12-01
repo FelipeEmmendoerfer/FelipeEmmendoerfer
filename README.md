@@ -80,10 +80,6 @@ Tela de login desktop em Python com PySimpleGUI, opção de salvar login e persi
 ## 📊 Estatísticas
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FelipeEmmendoerfer&theme=tokyonight" alt="Resumo do perfil" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FelipeEmmendoerfer&theme=tokyonight" alt="Repositórios por linguagem" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FelipeEmmendoerfer&theme=tokyonight" alt="Linguagens com mais commits" />
 </p>
